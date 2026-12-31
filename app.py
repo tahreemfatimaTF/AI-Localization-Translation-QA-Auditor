@@ -67,12 +67,13 @@ with tabs[0]:
         st.dataframe(
             [{"Key": f["key"], "Defect": LABELS[f["type"]], "Detail": f["detail"],
               "English": f["source"], "Urdu": f["target"]} for f in checked["verified"]],
-            hide_index=True, width="stretch")
+            hide_index=True, width="stretch",
+            column_config={c: st.column_config.TextColumn(width="medium") for c in ("Detail", "English", "Urdu")})
     else:
         st.success("No rule-based defects in this file.")
 
 with tabs[1]:
-    st.warning("Not verified. The model can be wrong in both directions, so a Urdu speaker must decide.")
+    st.warning("Not verified. The model can be wrong in both directions, so an Urdu speaker must decide.")
     if not reviewed:
         st.info("No AI review yet. Use Run AI review in the sidebar.")
     else:
