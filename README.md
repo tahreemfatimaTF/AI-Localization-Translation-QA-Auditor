@@ -44,7 +44,39 @@ python tools/security_scan.py          # secrets, emails and local paths in file
 
 ## Measured results
 
-The live evaluation is being recorded and will be added in the next commit.
+One recorded run ([evals/results.json](evals/results.json)) with `gemma3:4b` on CPU. The clean scenario
+has 12 strings; the other has 12 seeded defects across a 12-string file (7 for rules, 5 for AI).
+A finding counts as detected only if both the key and the defect type match.
+
+**Rules (deterministic)**
+
+| Scenario | Seeded | Detected | Missed | False alarms | Time |
+|---|---|---|---|---|---|
+| Clean | 0 | 0 | 0 | 0 | 0.7 ms |
+| Seeded defects | 7 | 7 | 0 | 0 | 0.2 ms |
+
+**AI review (advisory)**
+
+| Scenario | Seeded | Detected | Missed | False alarms | Time |
+|---|---|---|---|---|---|
+| Clean | 0 | 0 | 0 | 3 | 110.9 s |
+| Seeded defects | 5 | 3 | 2 | 3 | 94.2 s |
+
+**Glossary extraction:** 5 of 7 approved terms correct, 2 missed, 2 wrong, in 36.5 s.
+
+What the numbers mean:
+
+- The rules and the seeded defects were written together, so 7 of 7 is a regression check, not an
+  estimate of performance on real files.
+- The AI review is weak. It gave as many false alarms as detections on the defect file and also flagged
+  3 of 12 clean strings. It flagged `project.delete` in both files, so that detection shows little real
+  discrimination.
+- `auth.sign_in` was missed because extraction never accepted "workspace" (the model wrote "work space"),
+  so there was no evidence to retrieve. `backup.done` was missed even though its term was in the glossary.
+- One AI "false alarm", `quota.limit`, is on a string whose number really is wrong. The rules own that defect.
+- The check for terms already present removed 4 wrong terminology claims on the clean file and 2 on the other.
+- The extraction and review prompts were each revised once during development, and there is no separate
+  held-out set.
 
 ## Limitations
 

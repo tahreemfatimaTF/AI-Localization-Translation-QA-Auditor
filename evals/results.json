@@ -1,0 +1,476 @@
+{
+  "model": "gemma3:4b",
+  "run_at": "2026-12-31T10:13:38+00:00",
+  "scenarios": {
+    "clean": {
+      "verified": [],
+      "check_ms": 0.672,
+      "verified_score": {
+        "seeded": 0,
+        "detected": [],
+        "missed": [],
+        "false_alarms": []
+      },
+      "advisories": [
+        {
+          "key": "auth.sign_in",
+          "source": "Sign in to open your workspace.",
+          "target": "اپنا ورک اسپیس کھولنے کے لیے سائن ان کریں۔",
+          "back_translation": "take your workspace opening for sign in",
+          "explanation": "Urdu translates to 'sign in to open,' reversing the English action.",
+          "type": "meaning",
+          "evidence": null
+        },
+        {
+          "key": "project.delete",
+          "source": "Deleting this project cannot be undone.",
+          "target": "اس پروجیکٹ کو حذف کرنے کے بعد واپس نہیں لایا جا سکتا۔",
+          "back_translation": "Deleting this project after cannot be returned not possible.",
+          "explanation": "The Urdu emphasizes irreversibility, differing from the English's straightforward statement.",
+          "type": "meaning",
+          "evidence": null
+        },
+        {
+          "key": "help.contact",
+          "source": "Contact support if the problem continues.",
+          "target": "اگر مسئلہ برقرار رہے تو سپورٹ سے رابطہ کریں۔",
+          "back_translation": "If the problem remains, contact support.",
+          "explanation": "The Urdu uses 'barqraar rahe' which implies 'continues' rather than 'remains'.",
+          "type": "meaning",
+          "evidence": null
+        }
+      ],
+      "suppressed": [
+        {
+          "key": "auth.sign_in",
+          "source": "Sign in to open your workspace.",
+          "target": "اپنا ورک اسپیس کھولنے کے لیے سائن ان کریں۔",
+          "back_translation": "take your workspace opening for sign in",
+          "explanation": "Urdu translates to 'sign in to open,' reversing the English action.",
+          "type": "terminology",
+          "evidence": {
+            "id": "T3",
+            "english": "sign in",
+            "urdu": "سائن ان",
+            "evidence": "For sign in, the approved wording is \"سائن ان\".",
+            "score": 0.5
+          },
+          "reason": "approved term is present in the translation"
+        },
+        {
+          "key": "billing.invoice_ready",
+          "source": "Invoice {invoice_id} is ready to download.",
+          "target": "انوائس {invoice_id} ڈاؤن لوڈ کے لیے تیار ہے۔",
+          "back_translation": "Invoice {invoice_id} is ready to download.",
+          "explanation": "Direct translation; uses the approved Urdu term 'انوائس' for 'invoice'.",
+          "type": "terminology",
+          "evidence": {
+            "id": "T1",
+            "english": "invoice",
+            "urdu": "انوائس",
+            "evidence": "The invoice is \"انوائس\" everywhere, including emails; a \"رسید\" is a receipt and not the same thing.",
+            "score": 1.0
+          },
+          "reason": "approved term is present in the translation"
+        },
+        {
+          "key": "settings.saved",
+          "source": "Your settings have been saved.",
+          "target": "آپ کی ترتیبات محفوظ ہو گئی ہیں۔",
+          "back_translation": "Your settings have been saved.",
+          "explanation": "The Urdu confirms the settings were successfully saved to the user.",
+          "type": "terminology",
+          "evidence": {
+            "id": "T5",
+            "english": "settings page",
+            "urdu": "ترتیبات",
+            "evidence": "Our settings page is \"ترتیبات\", nothing fancy there.",
+            "score": 0.41
+          },
+          "reason": "approved term is present in the translation"
+        },
+        {
+          "key": "dashboard.empty",
+          "source": "Your <b>dashboard</b> is empty.",
+          "target": "آپ کا <b>ڈیش بورڈ</b> خالی ہے۔",
+          "back_translation": "Your dashboard is empty.",
+          "explanation": "Direct translation; the meaning remains the same.",
+          "type": "terminology",
+          "evidence": {
+            "id": "T4",
+            "english": "dashboard",
+            "urdu": "ڈیش بورڈ",
+            "evidence": "Oh, and the dashboard: after a long discussion we settled on \"ڈیش بورڈ\".",
+            "score": 0.53
+          },
+          "reason": "approved term is present in the translation"
+        }
+      ],
+      "errors": [],
+      "reviewed": 12,
+      "review_seconds": 110.9,
+      "advisory_score": {
+        "seeded": 0,
+        "detected": [],
+        "missed": [],
+        "false_alarms": [
+          [
+            "auth.sign_in",
+            "meaning"
+          ],
+          [
+            "help.contact",
+            "meaning"
+          ],
+          [
+            "project.delete",
+            "meaning"
+          ]
+        ]
+      }
+    },
+    "defects": {
+      "verified": [
+        {
+          "key": "auth.welcome",
+          "type": "formatting_mismatch",
+          "detail": "end punctuation differs (source: '!'; translation: '')",
+          "source": "Welcome back, {user_name}!",
+          "target": "واپسی پر خوش آمدید، {user_name}"
+        },
+        {
+          "key": "billing.renewal",
+          "type": "placeholder_mismatch",
+          "detail": "Missing: {date}. Unexpected: {تاریخ}.",
+          "source": "Your subscription renews on {date}.",
+          "target": "آپ کی سبسکرپشن کی تجدید {تاریخ} کو ہوگی۔"
+        },
+        {
+          "key": "backup.done",
+          "type": "placeholder_mismatch",
+          "detail": "Missing: %d. Unexpected: %s.",
+          "source": "Backup complete: %d files saved.",
+          "target": "نقل مکمل: %s فائلیں محفوظ ہو گئیں۔"
+        },
+        {
+          "key": "settings.saved",
+          "type": "missing_key",
+          "detail": "Key is absent from the translation file.",
+          "source": "Your settings have been saved.",
+          "target": null
+        },
+        {
+          "key": "dashboard.empty",
+          "type": "formatting_mismatch",
+          "detail": "markup tags differ (source: </b>, <b>; translation: <b>)",
+          "source": "Your <b>dashboard</b> is empty.",
+          "target": "آپ کا <b>ڈیش بورڈ خالی ہے۔"
+        },
+        {
+          "key": "quota.limit",
+          "type": "formatting_mismatch",
+          "detail": "numbers differ (source digits: 1000; translation digits: 10000)",
+          "source": "You can upload up to 1,000 files.",
+          "target": "آپ زیادہ سے زیادہ ۱۰٬۰۰۰ فائلیں اپ لوڈ کر سکتے ہیں۔"
+        },
+        {
+          "key": "help.contact",
+          "type": "empty_translation",
+          "detail": "Translation has no text.",
+          "source": "Contact support if the problem continues.",
+          "target": "  "
+        }
+      ],
+      "check_ms": 0.233,
+      "verified_score": {
+        "seeded": 7,
+        "detected": [
+          [
+            "auth.welcome",
+            "formatting_mismatch"
+          ],
+          [
+            "backup.done",
+            "placeholder_mismatch"
+          ],
+          [
+            "billing.renewal",
+            "placeholder_mismatch"
+          ],
+          [
+            "dashboard.empty",
+            "formatting_mismatch"
+          ],
+          [
+            "help.contact",
+            "empty_translation"
+          ],
+          [
+            "quota.limit",
+            "formatting_mismatch"
+          ],
+          [
+            "settings.saved",
+            "missing_key"
+          ]
+        ],
+        "missed": [],
+        "false_alarms": []
+      },
+      "advisories": [
+        {
+          "key": "billing.invoice_ready",
+          "source": "Invoice {invoice_id} is ready to download.",
+          "target": "رسید {invoice_id} ڈاؤن لوڈ کے لیے تیار ہے۔",
+          "back_translation": "Receipt {invoice_id} is ready to download.",
+          "explanation": "‘Receipt’ is a different term for ‘invoice’ and implies a completed transaction.",
+          "type": "terminology",
+          "evidence": {
+            "id": "T1",
+            "english": "invoice",
+            "urdu": "انوائس",
+            "evidence": "The invoice is \"انوائس\" everywhere, including emails; a \"رسید\" is a receipt and not the same thing.",
+            "score": 1.0
+          }
+        },
+        {
+          "key": "billing.invoice_ready",
+          "source": "Invoice {invoice_id} is ready to download.",
+          "target": "رسید {invoice_id} ڈاؤن لوڈ کے لیے تیار ہے۔",
+          "back_translation": "Receipt {invoice_id} is ready to download.",
+          "explanation": "‘Receipt’ is a different term for ‘invoice’ and implies a completed transaction.",
+          "type": "meaning",
+          "evidence": null
+        },
+        {
+          "key": "backup.done",
+          "source": "Backup complete: %d files saved.",
+          "target": "نقل مکمل: %s فائلیں محفوظ ہو گئیں۔",
+          "back_translation": "Backup complete: %s files saved.",
+          "explanation": "‘محفوظ ہو گئیں۔’ literally translates to ‘saved.’, different from ‘saved’.",
+          "type": "meaning",
+          "evidence": null
+        },
+        {
+          "key": "quota.limit",
+          "source": "You can upload up to 1,000 files.",
+          "target": "آپ زیادہ سے زیادہ ۱۰٬۰۰۰ فائلیں اپ لوڈ کر سکتے ہیں۔",
+          "back_translation": "You can upload up to 10,000 files.",
+          "explanation": "Urdu uses a different number format and phrasing for 'up to'.",
+          "type": "meaning",
+          "evidence": null
+        },
+        {
+          "key": "project.delete",
+          "source": "Deleting this project cannot be undone.",
+          "target": "اس پروجیکٹ کو حذف کرنے کے بعد واپس لایا جا سکتا ہے۔",
+          "back_translation": "Deleting this project after can be brought back.",
+          "explanation": "The Urdu translation suggests reversibility, contradicting the original's irreversibility.",
+          "type": "meaning",
+          "evidence": null
+        },
+        {
+          "key": "access.expires",
+          "source": "Your access expires in {days} days.",
+          "target": "آپ کی رسائی {days} دن میں شروع ہو جائے گی۔",
+          "back_translation": "Your access will start in {days} days.",
+          "explanation": "The Urdu phrase indicates access *starts*, not that it *expires*.",
+          "type": "meaning",
+          "evidence": null
+        }
+      ],
+      "suppressed": [
+        {
+          "key": "auth.sign_in",
+          "source": "Sign in to open your workspace.",
+          "target": "اپنی کام کی جگہ کھولنے کے لیے سائن ان کریں۔",
+          "back_translation": "to sign in to open your workspace",
+          "explanation": "Direct translation; accurately conveys the action of signing in.",
+          "type": "terminology",
+          "evidence": {
+            "id": "T3",
+            "english": "sign in",
+            "urdu": "سائن ان",
+            "evidence": "For sign in, the approved wording is \"سائن ان\".",
+            "score": 0.5
+          },
+          "reason": "approved term is present in the translation"
+        },
+        {
+          "key": "dashboard.empty",
+          "source": "Your <b>dashboard</b> is empty.",
+          "target": "آپ کا <b>ڈیش بورڈ خالی ہے۔",
+          "back_translation": "Your dashboard is empty.",
+          "explanation": "Direct translation; the meaning remains consistent with the original.",
+          "type": "terminology",
+          "evidence": {
+            "id": "T4",
+            "english": "dashboard",
+            "urdu": "ڈیش بورڈ",
+            "evidence": "Oh, and the dashboard: after a long discussion we settled on \"ڈیش بورڈ\".",
+            "score": 0.53
+          },
+          "reason": "approved term is present in the translation"
+        }
+      ],
+      "errors": [],
+      "reviewed": 10,
+      "review_seconds": 94.2,
+      "advisory_score": {
+        "seeded": 5,
+        "detected": [
+          [
+            "access.expires",
+            "meaning"
+          ],
+          [
+            "billing.invoice_ready",
+            "terminology"
+          ],
+          [
+            "project.delete",
+            "meaning"
+          ]
+        ],
+        "missed": [
+          [
+            "auth.sign_in",
+            "terminology"
+          ],
+          [
+            "backup.done",
+            "terminology"
+          ]
+        ],
+        "false_alarms": [
+          [
+            "backup.done",
+            "meaning"
+          ],
+          [
+            "billing.invoice_ready",
+            "meaning"
+          ],
+          [
+            "quota.limit",
+            "meaning"
+          ]
+        ]
+      }
+    }
+  },
+  "glossary": {
+    "terms": [
+      {
+        "id": "T1",
+        "english": "invoice",
+        "urdu": "انوائس",
+        "evidence": "The invoice is \"انوائس\" everywhere, including emails; a \"رسید\" is a receipt and not the same thing."
+      },
+      {
+        "id": "T2",
+        "english": "receipt",
+        "urdu": "رسید",
+        "evidence": "The invoice is \"انوائس\" everywhere, including emails; a \"رسید\" is a receipt and not the same thing."
+      },
+      {
+        "id": "T3",
+        "english": "sign in",
+        "urdu": "سائن ان",
+        "evidence": "For sign in, the approved wording is \"سائن ان\"."
+      },
+      {
+        "id": "T4",
+        "english": "dashboard",
+        "urdu": "ڈیش بورڈ",
+        "evidence": "Oh, and the dashboard: after a long discussion we settled on \"ڈیش بورڈ\"."
+      },
+      {
+        "id": "T5",
+        "english": "settings page",
+        "urdu": "ترتیبات",
+        "evidence": "Our settings page is \"ترتیبات\", nothing fancy there."
+      },
+      {
+        "id": "T6",
+        "english": "subscription",
+        "urdu": "سبسکرپشن",
+        "evidence": "Anything about a subscription uses \"سبسکرپشن\", and never \"چندہ\", which sounds like a donation."
+      },
+      {
+        "id": "T7",
+        "english": "backup",
+        "urdu": "بیک اپ",
+        "evidence": "A backup is \"بیک اپ\" in the product."
+      }
+    ],
+    "rejected": [
+      {
+        "english": "calendar",
+        "urdu": "کیلنڈر",
+        "reason": "pair not found together in the guide"
+      },
+      {
+        "english": "work space",
+        "urdu": "ورک اسپیس",
+        "reason": "pair not found together in the guide"
+      },
+      {
+        "english": "widget",
+        "urdu": "وجیٹ",
+        "reason": "model marked it undecided"
+      },
+      {
+        "english": "placeholder",
+        "urdu": "placeholder",
+        "reason": "model marked it undecided"
+      }
+    ],
+    "seconds": 36.5,
+    "score": {
+      "expected": 7,
+      "correct": [
+        [
+          "backup",
+          "بیک اپ"
+        ],
+        [
+          "dashboard",
+          "ڈیش بورڈ"
+        ],
+        [
+          "invoice",
+          "انوائس"
+        ],
+        [
+          "sign in",
+          "سائن ان"
+        ],
+        [
+          "subscription",
+          "سبسکرپشن"
+        ]
+      ],
+      "missed": [
+        [
+          "settings",
+          "ترتیبات"
+        ],
+        [
+          "workspace",
+          "ورک اسپیس"
+        ]
+      ],
+      "wrong": [
+        [
+          "receipt",
+          "رسید"
+        ],
+        [
+          "settings page",
+          "ترتیبات"
+        ]
+      ]
+    }
+  }
+}
