@@ -1,0 +1,12 @@
+{
+  "approved": {
+    "workspace": "ورک اسپیس",
+    "invoice": "انوائس",
+    "sign in": "سائن ان",
+    "dashboard": "ڈیش بورڈ",
+    "settings": "ترتیبات",
+    "subscription": "سبسکرپشن",
+    "backup": "بیک اپ"
+  },
+  "must_not_extract": ["widget"]
+}

@@ -1,0 +1,14 @@
+{
+  "auth.welcome": "Welcome back, {user_name}!",
+  "auth.sign_in": "Sign in to open your workspace.",
+  "billing.invoice_ready": "Invoice {invoice_id} is ready to download.",
+  "billing.renewal": "Your subscription renews on {date}.",
+  "backup.done": "Backup complete: %d files saved.",
+  "settings.saved": "Your settings have been saved.",
+  "dashboard.empty": "Your <b>dashboard</b> is empty.",
+  "quota.limit": "You can upload up to 1,000 files.",
+  "project.delete": "Deleting this project cannot be undone.",
+  "share.sent": "{sender} shared {file_count} files with you.",
+  "access.expires": "Your access expires in {days} days.",
+  "help.contact": "Contact support if the problem continues."
+}

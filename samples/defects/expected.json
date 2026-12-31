@@ -1,0 +1,18 @@
+{
+  "verified": [
+    ["settings.saved", "missing_key"],
+    ["help.contact", "empty_translation"],
+    ["billing.renewal", "placeholder_mismatch"],
+    ["backup.done", "placeholder_mismatch"],
+    ["auth.welcome", "formatting_mismatch"],
+    ["dashboard.empty", "formatting_mismatch"],
+    ["quota.limit", "formatting_mismatch"]
+  ],
+  "advisory": [
+    ["auth.sign_in", "terminology"],
+    ["billing.invoice_ready", "terminology"],
+    ["backup.done", "terminology"],
+    ["project.delete", "meaning"],
+    ["access.expires", "meaning"]
+  ]
+}

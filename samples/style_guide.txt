@@ -1,0 +1,25 @@
+NORTHLIGHT CLOUD (fictional product) - notes for Urdu translators
+Synthetic document written for a demo.
+
+Hi all, a few things that keep coming up in review. We address the reader
+politely, so it is always "آپ", never "تم". Keep sentences short.
+
+When people talk about a workspace we call it "ورک اسپیس". Somebody used
+"کام کی جگہ" last spring and customers thought we meant their office, so please
+avoid that one. The invoice is "انوائس" everywhere, including emails; a
+"رسید" is a receipt and not the same thing.
+
+For sign in, the approved wording is "سائن ان". Do not write "داخلہ".
+Oh, and the dashboard: after a long discussion we settled on "ڈیش بورڈ".
+Our settings page is "ترتیبات", nothing fancy there. Anything about a
+subscription uses "سبسکرپشن", and never "چندہ", which sounds like a donation.
+
+A backup is "بیک اپ" in the product. Please do not use "نقل" for it, because
+that only means a copy.
+
+Still open: nobody has decided what to do with widget. "وجیٹ" and "خانہ"
+were both suggested. Neither is approved yet, so leave a question for the
+language lead if you meet it.
+
+Placeholders such as {user_name} or %d stay exactly as they are. Numbers may use
+Urdu digits, so 1,000 can be written ۱٬۰۰۰. Sentences end with the Urdu full stop.
